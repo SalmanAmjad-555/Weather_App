@@ -62,7 +62,7 @@ const Weather = () => {
     }
 
     useEffect(()=>{
-        search("Multan");
+        search(" ");
     },[])
 
   return (
